@@ -1,6 +1,20 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  RewriteRule ^services/?$ seo-route-services.html [L]
+  RewriteRule ^about/?$ seo-route-about.html [L]
+  RewriteRule ^gallery/?$ seo-route-gallery.html [L]
+  RewriteRule ^contact/?$ seo-route-contact.html [L]
+  RewriteRule ^services/emergency-electrician-24-7/?$ seo-route-services-emergency-electrician-24-7.html [L]
+  RewriteRule ^services/electrical-repair-dubai/?$ seo-route-services-electrical-repair-dubai.html [L]
+  RewriteRule ^services/wiring-rewiring-services/?$ seo-route-services-wiring-rewiring-services.html [L]
+  RewriteRule ^services/lighting-installation-repair/?$ seo-route-services-lighting-installation-repair.html [L]
+  RewriteRule ^services/switch-socket-repair/?$ seo-route-services-switch-socket-repair.html [L]
+  RewriteRule ^services/circuit-breaker-repair/?$ seo-route-services-circuit-breaker-repair.html [L]
+  RewriteRule ^services/fan-installation-repair/?$ seo-route-services-fan-installation-repair.html [L]
+  RewriteRule ^services/outdoor-garden-lighting/?$ seo-route-services-outdoor-garden-lighting.html [L]
+  RewriteRule ^services/electrical-safety-inspection/?$ seo-route-services-electrical-safety-inspection.html [L]
+  RewriteRule ^services/appliance-connection/?$ seo-route-services-appliance-connection.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^ index.html [L]
